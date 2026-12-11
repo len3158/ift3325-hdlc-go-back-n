@@ -1,0 +1,57 @@
+La couche physique :
+
+signal analogique : nonbres de valeurs continues, illimitées
+signal digital (numérique) : nombres de valeurs limitées, discrètes.
+
+Diapo fonction sinus :
+
+A = 1 -> l'amplitude
+f = 2 -> fréquence (par exemple ici, frequence = le signal se répète 2 fois 
+par seconde)
+phi = la phase
+
+En général, un signal est composé d'une infinité de composantes harmoniques.
+
+Dans l'exemple de la diapo 7, il n'y a qu'une seule composante harmonique (cas spécial)
+
+Diapo 9 : le 3 eme signal a deux composantes harmoniques
+
+Diapo 10 : 3 eme signal a un nombre infini de composantes
+
+Theoreme de fourier
+
+Diapo 22 :
+
+300 -> 1
+8 ->	x
+
+300x = 8 => x = 8/300 (temps pris pour envoyer les 8 bits) qui correspond a la periode
+
+F = 300/8
+3000 / 37.5 = 80 harmoniques pour un debit 300 (maximum)
+
+Faire la meme chose pour les autres debits pour demain
+
+Répondre aux autres questions
+
+Le debit maximal sur une voix telephonique ?
+Qu'est-ce qui explique ce bas debit ?
+
+diapo 38
+
+SNR_db = 10 * log_10(signal/bruit) = 30
+log_10(signal/bruit) = 3
+=> signal/bruit = 10^3 = 1000
+
+tres important question type de l'intra
+
+diapo 39
+Les exercices du cours ont une grande probabilité d'apparaitre dans le cours,
+donc faites-les !!!!
+
+Dès qu'il y a notion de bruit, on doit utiliser shanon.
+
+voir details calcul cahier star wars
+
+
+Pour un signal numérique : débit = rapidité de modulation (puisqu'il n'y a que 2 valeurs binaires)

@@ -1,0 +1,44 @@
+Comment savoir si on a reçu tous les fragments ?
+
+On doit avoir recu le fragment le mooreFragment = 0 (donc necessairement le 
+dernier offset) ET tous les fragments de maniere a ce que tous les offsets 
+permettent de reconstituer le paquet.
+
+Que faire en cas de perte de fragments ?
+
+Le temporisateur expire et on va simplement supprimer les paquets qu'on a
+reçu précedemment (qui faisaient parti de la trame complete)
+
+Que faire en cas de dé-séquencement ?
+
+On compare les paquets selon leur offset pour les re-combiner
+
+PING est basé sur ICMP echo
+
+COmment utiliser traceroute ?
+
+On utilise TTL.
+
+TTL =0 envoie au prochain routeur
+routeur trouve TTL = 0, detruit le paquet et envoie a la source un mesage d'erreur.
+
+TTL = 1 envoie au prochain routeur, le prochain routeur decremente et transmet au suivant.
+Le suivant trouve TTL = 0, detruit le paqeut et envoie a la source un message d'erreur.
+
+TTL = 2 et ainsi de suite jusqu'a ce que on atteigne la destination.
+
+On utilise le même procédé pour déterminer le MTU maximum dans un réseau.
+
+On utilise le bit DF (Dont Fragment). On envoie une trame que l'on propage
+avec DF = 1. Tant que l'on ne recoit pas d'erreur d'un routeur qui n'a pas 
+pu fragmenter le paquet, alors que le MTU du reseau auquel il veux trasmettre < au MTU du paquet, on considere la taille du MTU du paquet en envoyer comme la taille maximum. Quand on recoit l'erreur, on diminue la trame du paquet et on repropage le paquet. On reitère le procédé jusqu'a la destination, puit on enregistre quel etait la taille du MTU que l'on a eu pour envoyer le paquet jusqu'a la destination.
+
+On fait de manière ad-hoc. Tant que le paquet ne passe pas tout le réseau, on diminue le MTU par 2. Puis, si il y a possibilité d'augmenter le débit, on incrémente petit a petit le MTU jusqu'à ce que le paquet ne passe plus. (il n'y a pas de standard implémenté).
+
+
+
+table ARP et adresse MAC, ne pas bruler les etapes
+
+l'adresse physique n'est connue que lorsque les 2 machines sont dans le meme
+reseau local. De toutes façons, il n'y a pas besoin si les machines ne sont
+pas dans el meme sous-reseau

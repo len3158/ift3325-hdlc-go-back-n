@@ -1,0 +1,13 @@
+
+I,0,0 : Envoie la trame 0, j'attends de recevoir la trame 0
+
+RNR,4 : Ne m'envoie pas encore la trame, j'attends la 4
+
+RR,0,P : Je suis pret a recevoir la reponse, j'envoie la trame 0
+
+P : Polling (forcer la reponse)
+
+F : Confirmation de la reception
+
+RR,3,F : Reponse, on a recu toutes les trames jusqu'à 2, on attends la trame 3
+

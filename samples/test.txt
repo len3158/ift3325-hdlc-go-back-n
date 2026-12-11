@@ -1,0 +1,23 @@
+Communication point-à-point :
+
+Les circuits téléphoniques : Une connection physique est établie entre la source et le destination.
+(Opératrices dans les anciens films qui établissent la connexion).
+La qualité de service es garantie. Puisque l'on a un circuit physique.
+
+Peu fiable, si les centres de connexion/le fils est coupé, la communication est interrompue.
+
+Internet NE GARANTI PAS de qualité de service. Mais est plus fiable que le réseau téléphonique,
+car il n'y a pas de réel circuit physique entre la source et la destination,
+c'est le "coeur" du réseau qui se "débrouille" pour acheminer l'information de la source vers la destination.
+
+LAN - Local Area Network : jusqu'à ~10km
+MAN - Metropolitan Area Network : Jusqu'à ~quelques 100 km.
+WAN - Wide Area Network : plusieurs 1000km~
+PAN - Personnal Area Network : Quelques metres
+BAN - Body Area Network : Quelques centimètre (senseurs pour la santé par exemple)
+
+3 composantes :
+
+_ Protocole
+_ Sémantique
+_ Temporelle

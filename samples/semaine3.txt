@@ -1,0 +1,86 @@
+Certains points du modèle OSI peuvent prendre du temps, non seulement
+à cause des procédures, mais aussi à cause des conflits d'intérêts.
+
+- Transport : Lorsque un routeur retransmet des paquets, il peut arriver
+que le buffer du routeur se remplisse car celui-ci n'est pas assez rapide.
+On va avoir des paquets qui seront détruits. Il faut donc assurer une
+certaine fiabilité pour détecter les paquets détruits/perdus.
+
+Le point fort de TCP est le contrôle de flux.
+
+La couche session va déterminer quel type de fichier il s'agit, et déterminer
+qu'est-ce qu'il faut renvoyer.
+
+La couche présentation : le formattage des données.
+
+La couche Application : Le type de service (application) qui utilise le cannal de communication.
+
+Mais OSI fut et reste peut utilisé.
+
+ARPANET : "Première version d'internet"
+
+TCP/IP n'a pas été développé via un standard.
+
+De nos jours, la couche application peut gérer ou se passer de la couche
+présentation et session.
+
+Un routeur contient 3 niveau de couches :
+
+IP -> Trouver un lien entre la source et la destination
+Link (Network Access) -> peut détecter et corriger les erreurs
+Physique 
+
+
+Role des standards : Interopérabilité
+
+Anvantages : Interopérabilité
+	     Conpétition (car tout le monde utilise le meme standard,
+			  mais l'implémentation peut etre différente pour 			  chacun )
+
+Desavantages : Difficile a modifier (difficile d'innover)
+               Peut avoir plusieurs standards pour la même chose
+
+
+Dans un réseau on a K sources et L destinations qui exigent X protocoles et
+Y implémentations.
+
+Si on n'utilise pas de protocole standard, combien a-t-on besoin de X protocoles et Y implémentations ? X = k*l, Y = 2k*l (car un protocole permet
+de communiquer entre 2 machines. Mais on peut avoir une implémentation différente pour chacune des 2 machines)
+
+Si on utilise un protocole standard, combien a-t-on besoin de X' protocoles et Y' implémentations ? X' = 1, Y' = k+L
+
+------------------------------------------
+
+- Éviter les interactions entre les différentes couches.
+- Ne pas mélanger des éléments qui n'ont pas le même niveau d'abstraction.
+- Fonctions bien définies
+
+
+Les données que l'on reçoit pour la couche N, on ajoute une entête pour qu'elles deviennent les données pour la couche N-1 (la couche inférieure dans la vue top-down 
+de la pile de couches).
+
+SDU : Service Data Unit - Correspond au PDU que l'on a reçu de la couche supérieure.
+PDU : Protocol Data Unit
+PCI : Protocol Control Information
+
+Fonctionnalités nécessaire pour que ce modele en couche fonctionne ?
+
+Ordonnancement de paquets
+Encapsulation de paquets
+Adressage des paquets
+Detection et correction d'erreurs
+Controle de flux
+
+La taille maximale theorique d'un paquet est de 64 ko.
+La taille maximale d'information qui peut etre transmise sur internet est de 1500 octets.
+Il va donc falloir faire beaucoup de paquets de 1500 octets pour transmettre 64 ko.
+
+ATM : Asynchronus Transfer Mode (ancienne technologie)
+ATM a determine qu'il fallait une taille fixe de petite taille (48 bytes ?), pour obtenir de bonnes performances.
+
+Quelques tailles par défaut de la trame MTU
+Ethernet : 1500 octets
+Wifi :
+
+Deferentiated services (a regarder le fonctionnement)
+

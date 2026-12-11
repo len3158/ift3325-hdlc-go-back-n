@@ -1,0 +1,74 @@
+Supposons que l'on a une source A et une destination B.
+
+A envoit un signal numérique.
+
+Comment B va-t-il pouvoir décoder le signal ?
+
+-> Connaitre quand le bit commence et quand le bit termine.
+car on ne peut pas supposer que les horloges des ordinateurs sont synchrones
+
+Une augmentation du débit cause une augmentation du taux d'erreur
+
+Une augmentation du SNR cause une diminution du taux d'erreur
+
+NRZ : Le problème majeur est la resynchronisation, quand il y a la même
+valeur pendant longtemps
+
+Psedoternary : Pas de signal lorsque l'on lit 1.
+
+Manchester : La transmission des bits représente en fait une horloge
+0 : On a une transition du haut vers le bas
+1 : On fait une transition du bas vers le haut
+
+Le XOR entre l'horloge et les données donnent le signal manchester.
+
+On a donc une transition entre le 0 et le 1. On peut tout le temps se 
+re-synchroniser meme si on a une longue suite de 0 ou de 1
+
+On intègre donc l'horloge avec le signal
+
+Desavantage mancherter differential : On perd en débit. On plus de transitions
+mais on ne gagne rien en débit
+
+-------------------------------------------------------------------------------
+
+En tous temps le receveur essaie d'interpréter le B8ZS et HDB3 pour se resynchroniser.
+
+Très peu gourmand en ressources.
+
+Si le pulse respecte le code, le receveur vas interpréter le code.
+Si a un quelconque moment, le code n'est pas respecté, le receveur interprète la
+séquence normalement.
+
+Quadrature PM : 12 phases, 4 valeurs d'amplitude
+
+PCM : théorème : Il faut que le nombre d'échantillons soit le double de la fréquence
+au minimum
+
+Transmission Asynchrone : 
+
+Question : Soit un canal parfait qui a une largeur de bande (bande passante) de ~3000 Hz.
+Si on utilise une modulation de phase (4 valeurs) combiné avec une modulation d’amplitude 
+(2 valeurs), calculer le temps nécessaire pour transmettre un caractère de 8 bits.
+Calculer la rapidité de modulation dans ce cas.
+
+8 valeurs de signal -> 4*2 = 8 -> 3 bits
+
+debit = 2*h*log_10(nbvaleurs)
+
+Pas de bruit on utilise pas Shannon mais nightwisk
+On peut ensuite calculer le debit, puis une simple règle de trois et on trouve la rapidite
+
+-------------------------------------------------------------------------------
+
+Couche liaison
+
+
+On doit avoir des éléments (de l'information) pour identifier le début d'une trame et la fin d'une trame
+
+"DLE STX : DLE Start Txt"
+"DLE ETX : DLE End txt"
+
+Character Stuffing : On dédouble les DLE pour pouvoir retrouver la fin de la trame
+p.11 On dédouble seulement DLE (mais pas ceux de début de la trame et ceux de la fin de trame).
+

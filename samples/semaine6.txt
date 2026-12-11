@@ -1,0 +1,16 @@
+avec les code 111 et 000 de l'exemple précédent, on a une distance de
+Hamming de 3, on peut donc au plus détecter 2 erreurs et en corriger 1
+
+
+p 25 : distance de hamming : 6
+On peut detecter des erreurs doubles, et corriger des erreurs simples
+
+p 26
+Le bit de parité n,est pas réalisable dans la vraie vie parce qu'il ne peut
+détecter que les erreurs simples, mais pas les erreurs en rafale.
+
+(Supposons qu'une erreur en rafale substitue deux 1 dans une suite de bits par
+0, le test avec le bit de parité va etre bon, alors que l'information est 
+erronee)
+
+p 35 a revoir

@@ -1,0 +1,23 @@
+Si le cout est la distance entre chaque noeuds,
+le cout est la somme des distances.
+
+Mais si le cout est la capacité (debit), ça ne fait pas de sens
+d'additionner les débits. La capacité maximum est la capacité
+du du lien ayant le plus faible débit.
+
+réseau ad-hoc : réseau mobile dont la topologie est dynamique
+
+diapo p.28, les noeuds représentent les couts directement (on a change leur
+label)
+
+Bellman-Ford et Diksjtra trouvent le meme resultat
+
+En general on utilise Diksjtra, mais il ne fonctionne pas lorsque les couts
+sont negatifs. On va donc utiliser Bellman-Ford.
+
+En terme d'efficacité, Dikjstra est plus efficace.
+
+Deux approches différentes mais donnent le meme resultat.
+
+Determiner le chemin le plus court entre source et destionation, donne
+aussi un arbre de recouvrement minimal.
